@@ -11,6 +11,14 @@ Try the module interface in the browser: [Open web preview](https://deskgram2.co
 
 
 
+## Screenshots
+
+![Source channels](assets/screenshots/collecting-from-comments__channels__en.png)
+
+![Collection filters](assets/screenshots/collecting-from-comments__filters__en.png)
+
+![Collection results](assets/screenshots/collecting-from-comments__results__en.png)
+
 ## About the module
 
 | Parameter | What is inside |
